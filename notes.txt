@@ -1,0 +1,21 @@
+npm init -y        to initiliaze the node project
+npx tsc --init          to initiliaze the type-script project
+npm i typescript     to install type-script
+
+npm i pg @types/pg        to install the postgress in typescript project
+ npm install express @types/express
+
+
+update the ./src  rootDir
+update the ./dist outDir
+
+------------------
+npm installl prisma
+
+npx prisma init -------> to initialize prisma in project
+
+
+
+npx prisma migrate dev    -------> to create the migration
+
+npx prisma generate
